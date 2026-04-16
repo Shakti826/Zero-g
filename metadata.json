@@ -1,0 +1,6 @@
+{
+  "name": "Zero-G",
+  "description": "A minimalist digital decluttering tool providing custom PowerShell and Terminal commands for device cleanup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
